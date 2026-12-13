@@ -1,0 +1,71 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pre-Pump Hunter</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0d3b3e">
+<style>
+:root{color-scheme:light dark;--bg:#eef4f3;--card:#fff;--tx:#102a2c;--mut:#587173;--hot:#a85b00}
+@media(prefers-color-scheme:dark){:root{--bg:#0a2224;--card:#123336;--tx:#e6f2f0;--mut:#9bb9b7;--hot:#ffb547}}
+body{font:15px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--tx);max-width:640px;margin:auto;padding:14px}
+h1{font-size:22px;margin:4px 0}h2{font-size:17px;margin-top:22px}button,input{font:inherit;padding:8px 12px;border-radius:8px;border:1px solid var(--mut);background:var(--card);color:var(--tx)}input{width:110px}
+article{background:var(--card);border-radius:10px;padding:12px;margin:10px 0}.m{color:var(--mut);font-size:13px}b{color:var(--hot)}a{color:inherit}
+</style></head><body>
+<h1>Pre-Pump Hunter</h1>
+<label>Modal (USDT) <input id="modal" type="number" inputmode="decimal"></label> <button id="go">Pindai sekarang</button>
+<p id="status" class="m">Memuat…</p>
+<h2>Posisi saya</h2><div id="pos"></div>
+<h2>Kandidat</h2><div id="list"></div>
+<h2>Riwayat sinyal bot</h2><div id="hist" class="m"></div>
+<script type="module">
+import {scan,get,size,stats,CFG} from './engine.js';
+const $=i=>document.getElementById(i),f=n=>+(+n).toPrecision(5);
+const load=(k,d)=>{try{return JSON.parse(localStorage[k])??d}catch(e){return d}};
+let pos=load('pos',[]),done=load('done',[]),data={list:[],history:[]},px={},busy=false;
+$('modal').value=load('modal',600);
+const save=()=>{try{localStorage.pos=JSON.stringify(pos);localStorage.done=JSON.stringify(done);localStorage.modal=$('modal').value}catch(e){}};
+const lost=()=>-done.filter(d=>new Date(d.t).toDateString()===new Date().toDateString()).reduce((s,d)=>s+d.pnl,0);
+function render(){
+  const m=+$('modal').value;
+  $('status').textContent=data.updated?`Pindai ${new Date(data.updated).toLocaleString('id-ID')}, ${data.scanned} pair. BTC 24j ${data.btc24.toFixed(1)}%${data.weak?', pasar lemah':''}${data.filtered?'':'. Daftar Tokocrypto belum diisi'}`:'Belum ada data. Tekan Pindai sekarang.';
+  $('list').innerHTML=data.list.map((x,i)=>{const p=px[x.s]||x.price;return `<article><a target="_blank" href="https://www.tradingview.com/chart/?symbol=BINANCE:${x.s}">${x.s}</a> <b>Radar ${x.radar}, skor ${x.score}</b>
+  <div>Kini ${f(p)} (${((p/x.price-1)*100).toFixed(1)}% sejak sinyal)</div>
+  <div>Stop ${f(x.price*(1-x.stop/100))}, target ${f(x.price*(1+x.target/100))}</div>
+  <div>Ukuran maks ${size(m,x.stop,data.weak).toFixed(1)} USDT</div>
+  <div class="m">Volume ${x.vr.toFixed(1)}x, beli agresif ${x.buy.toFixed(0)}%, vs BTC ${x.rs.toFixed(1)}%, jarak puncak ${x.gap.toFixed(1)}%, spread ${x.spread.toFixed(2)}%, bid ${x.imb.toFixed(0)}%</div>
+  <button data-buy="${i}">Catat beli</button></article>`}).join('')||'<p class="m">Tidak ada yang lolos. Tunggu.</p>';
+  $('pos').innerHTML=(lost()>=m*.015?'<p><b>Batas rugi harian 1,5% tercapai. Berhenti hari ini.</b></p>':'')+(pos.map((o,i)=>{const p=px[o.s]||o.price,ch=(p/o.price-1)*100;
+  const warn=p<=o.stop?'STOP tersentuh':p>=o.target?'TARGET tercapai':Date.now()-o.t>CFG.hold?'Lewat 48 jam, keluar':'';
+  return `<article>${o.s} ${ch.toFixed(2)}% <b>${warn}</b><div class="m">Beli ${f(o.price)}, ${o.usd} USDT, stop ${f(o.stop)}, target ${f(o.target)}</div><button data-close="${i}">Tutup posisi</button></article>`}).join('')||'<p class="m">Belum ada posisi.</p>');
+  const h=data.history.filter(g=>g.r!=null);
+  $('hist').textContent=['A','B'].map(r=>`Radar ${r}: ${stats(h.filter(g=>g.radar===r).map(g=>g.r))}`).join(' | ')+` | berjalan ${data.history.length-h.length}`;
+}
+document.onclick=e=>{
+  const b=e.target.dataset,m=+$('modal').value;
+  if(b.buy){const x=data.list[b.buy];
+    if(pos.length>=3)return alert('Sudah 3 posisi.');if(lost()>=m*.015)return alert('Batas rugi harian tercapai.');
+    if(!confirm('Sudah cek: berita buruk, unlock dekat, delisting/monitoring tag, order book Tokocrypto? Semua aman?'))return;
+    const price=+prompt('Harga beli sebenarnya',px[x.s]||x.price);if(!(price>0))return;
+    const usd=+prompt('Jumlah USDT',size(m,x.stop,data.weak).toFixed(1));if(!(usd>0))return;
+    pos.push({s:x.s,price,usd,t:Date.now(),stop:price*(1-x.stop/100),target:price*(1+x.target/100)});
+  }else if(b.close){const o=pos[b.close],out=+prompt('Harga jual',px[o.s]||o.price);if(!(out>0))return;
+    done.push({t:Date.now(),s:o.s,pnl:o.usd*(out/o.price-1)-o.usd*CFG.cost/100});pos.splice(b.close,1);
+  }else return;
+  save();render();
+};
+const REPO=''; // isi 'username/repo' HANYA jika aplikasi dihosting di Netlify
+async function remote(){
+  const o=location.hostname.split('.')[0],r=location.pathname.split('/')[1];
+  const repo=REPO||(location.hostname.endsWith('github.io')?o+'/'+r:'');
+  const url=repo?`https://raw.githubusercontent.com/${repo}/main/docs/data.json`:'data.json';
+  try{const j=await(await fetch(url+'?'+Date.now())).json();data={...data,history:j.history};if(j.updated>(data.updated||0))data={...j};render()}catch(e){}
+}
+async function live(){
+  if(busy)return;busy=true;
+  try{const sym=await(await fetch('symbols.json')).json();const res=await scan(sym,n=>$('status').textContent=`Memindai ${n}…`);data={...res,history:data.history};render()}
+  catch(e){$('status').textContent='Gagal: '+e.message+'. Cek koneksi atau pemblokiran ISP.'}
+  busy=false;
+}
+setInterval(async()=>{const s=[...new Set([...data.list,...pos].map(x=>x.s))];if(!s.length||document.hidden||busy)return;
+  try{for(const t of await get('ticker/price?symbols='+encodeURIComponent(JSON.stringify(s))))px[t.symbol]=+t.price;render()}catch(e){}},10000);
+setInterval(()=>document.hidden||remote(),60000);setInterval(()=>document.hidden||live(),300000);
+$('go').onclick=live;$('modal').onchange=()=>{save();render()};
+if(navigator.serviceWorker)navigator.serviceWorker.register('sw.js');
+render();remote();
+</script></body></html>
