@@ -1,15 +1,6 @@
 {
   "open": [
     {
-      "symbol": "LTCUSDT",
-      "entry": 43.7,
-      "sl": 41.7335,
-      "tp": 47.2397,
-      "size_usdt": 100.0,
-      "opened_ms": 1797711305124,
-      "score": 90
-    },
-    {
       "symbol": "RLUSDUSDT",
       "entry": 1.0007,
       "sl": 0.9556684999999999,
@@ -105,6 +96,19 @@
       "opened_ms": 1797696127172,
       "closed_ms": 1797778799999,
       "score": 85.81011792249782
+    },
+    {
+      "symbol": "LTCUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 43.7,
+      "exit": 43.78,
+      "ret_pct": -0.32,
+      "pnl_usdt": -0.32,
+      "dur_jam": 24.75,
+      "size_usdt": 100.0,
+      "opened_ms": 1797711305124,
+      "closed_ms": 1797800399999,
+      "score": 90
     }
   ],
   "last_signal": {
@@ -117,6 +121,7 @@
   "cooldown": {
     "BARDUSDT": 1797713999999,
     "EIGENUSDT": 1797721199999,
-    "SHELLUSDT": 1797778799999
+    "SHELLUSDT": 1797778799999,
+    "LTCUSDT": 1797800399999
   }
 }
