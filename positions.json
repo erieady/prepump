@@ -1,15 +1,6 @@
 {
   "open": [
     {
-      "symbol": "RLUSDUSDT",
-      "entry": 1.0007,
-      "sl": 0.9556684999999999,
-      "tp": 1.0817567,
-      "size_usdt": 100.0,
-      "opened_ms": 1797731654004,
-      "score": 80
-    },
-    {
       "symbol": "ZECUSDT",
       "entry": 664.3,
       "sl": 634.4064999999999,
@@ -109,6 +100,19 @@
       "opened_ms": 1797711305124,
       "closed_ms": 1797800399999,
       "score": 90
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 1.0007,
+      "exit": 1.0006,
+      "ret_pct": -0.51,
+      "pnl_usdt": -0.51,
+      "dur_jam": 24.1,
+      "size_usdt": 100.0,
+      "opened_ms": 1797731654004,
+      "closed_ms": 1797818399999,
+      "score": 80
     }
   ],
   "last_signal": {
@@ -122,6 +126,7 @@
     "BARDUSDT": 1797713999999,
     "EIGENUSDT": 1797721199999,
     "SHELLUSDT": 1797778799999,
-    "LTCUSDT": 1797800399999
+    "LTCUSDT": 1797800399999,
+    "RLUSDUSDT": 1797818399999
   }
 }
