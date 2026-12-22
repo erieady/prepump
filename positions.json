@@ -1,5 +1,24 @@
 {
-  "open": [],
+  "open": [
+    {
+      "symbol": "USD1USDT",
+      "entry": 0.99976,
+      "sl": 0.9547707999999999,
+      "tp": 1.08074056,
+      "size_usdt": 100.0,
+      "opened_ms": 1797979313005,
+      "score": 70
+    },
+    {
+      "symbol": "SNDKBUSDT",
+      "entry": 86.82,
+      "sl": 82.91309999999999,
+      "tp": 93.85242,
+      "size_usdt": 100.0,
+      "opened_ms": 1797979313005,
+      "score": 80
+    }
+  ],
   "closed": [
     {
       "symbol": "CHIPUSDT",
