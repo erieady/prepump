@@ -17,6 +17,15 @@
       "size_usdt": 100.0,
       "opened_ms": 1797979313005,
       "score": 80
+    },
+    {
+      "symbol": "RWUSDUSDT",
+      "entry": 0.9997,
+      "sl": 0.9547135,
+      "tp": 1.0806757,
+      "size_usdt": 100.0,
+      "opened_ms": 1797994607653,
+      "score": 70
     }
   ],
   "closed": [
