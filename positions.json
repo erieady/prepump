@@ -17,6 +17,15 @@
       "size_usdt": 100.0,
       "opened_ms": 1798078273272,
       "score": 100
+    },
+    {
+      "symbol": "ENAUSDT",
+      "entry": 0.1315,
+      "sl": 0.1255825,
+      "tp": 0.14215150000000001,
+      "size_usdt": 100.0,
+      "opened_ms": 1798128235589,
+      "score": 70
     }
   ],
   "closed": [
