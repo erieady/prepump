@@ -1,31 +1,22 @@
 {
   "open": [
     {
-      "symbol": "USD1USDT",
-      "entry": 0.99976,
-      "sl": 0.9547707999999999,
-      "tp": 1.08074056,
+      "symbol": "SOXLBUSDT",
+      "entry": 39.44,
+      "sl": 37.6652,
+      "tp": 42.63464,
       "size_usdt": 100.0,
-      "opened_ms": 1797979313005,
-      "score": 70
-    },
-    {
-      "symbol": "SNDKBUSDT",
-      "entry": 86.82,
-      "sl": 82.91309999999999,
-      "tp": 93.85242,
-      "size_usdt": 100.0,
-      "opened_ms": 1797979313005,
+      "opened_ms": 1798078273272,
       "score": 80
     },
     {
-      "symbol": "RWUSDUSDT",
-      "entry": 0.9997,
-      "sl": 0.9547135,
-      "tp": 1.0806757,
+      "symbol": "AAVEUSDT",
+      "entry": 92.41,
+      "sl": 88.25155,
+      "tp": 99.89520999999999,
       "size_usdt": 100.0,
-      "opened_ms": 1797994607653,
-      "score": 70
+      "opened_ms": 1798078273272,
+      "score": 100
     }
   ],
   "closed": [
@@ -144,6 +135,45 @@
       "opened_ms": 1797790031650,
       "closed_ms": 1797868799999,
       "score": 70
+    },
+    {
+      "symbol": "USD1USDT",
+      "outcome": "TIMEOUT",
+      "entry": 0.99976,
+      "exit": 0.99983,
+      "ret_pct": -0.49,
+      "pnl_usdt": -0.49,
+      "dur_jam": 24.3,
+      "size_usdt": 100.0,
+      "opened_ms": 1797979313005,
+      "closed_ms": 1798066799999,
+      "score": 70
+    },
+    {
+      "symbol": "SNDKBUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 86.82,
+      "exit": 87.42,
+      "ret_pct": 0.19,
+      "pnl_usdt": 0.19,
+      "dur_jam": 24.3,
+      "size_usdt": 100.0,
+      "opened_ms": 1797979313005,
+      "closed_ms": 1798066799999,
+      "score": 80
+    },
+    {
+      "symbol": "RWUSDUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 0.9997,
+      "exit": 0.9997,
+      "ret_pct": -0.5,
+      "pnl_usdt": -0.5,
+      "dur_jam": 24.05,
+      "size_usdt": 100.0,
+      "opened_ms": 1797994607653,
+      "closed_ms": 1798081199999,
+      "score": 70
     }
   ],
   "last_signal": {
@@ -159,6 +189,9 @@
     "SHELLUSDT": 1797778799999,
     "LTCUSDT": 1797800399999,
     "RLUSDUSDT": 1797818399999,
-    "ZECUSDT": 1797868799999
+    "ZECUSDT": 1797868799999,
+    "USD1USDT": 1798066799999,
+    "SNDKBUSDT": 1798066799999,
+    "RWUSDUSDT": 1798081199999
   }
 }
