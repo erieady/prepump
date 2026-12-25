@@ -1,15 +1,6 @@
 {
   "open": [
     {
-      "symbol": "ENAUSDT",
-      "entry": 0.1315,
-      "sl": 0.1255825,
-      "tp": 0.14215150000000001,
-      "size_usdt": 100.0,
-      "opened_ms": 1798128235589,
-      "score": 70
-    },
-    {
       "symbol": "BTCUSDT",
       "entry": 49836.98,
       "sl": 47594.3159,
@@ -209,6 +200,19 @@
       "opened_ms": 1798078273272,
       "closed_ms": 1798167599999,
       "score": 100
+    },
+    {
+      "symbol": "ENAUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 0.1315,
+      "exit": 0.1281,
+      "ret_pct": -3.09,
+      "pnl_usdt": -3.09,
+      "dur_jam": 24.93,
+      "size_usdt": 100.0,
+      "opened_ms": 1798128235589,
+      "closed_ms": 1798217999999,
+      "score": 70
     }
   ],
   "last_signal": {
@@ -229,6 +233,7 @@
     "SNDKBUSDT": 1798066799999,
     "RWUSDUSDT": 1798081199999,
     "SOXLBUSDT": 1798167599999,
-    "AAVEUSDT": 1798167599999
+    "AAVEUSDT": 1798167599999,
+    "ENAUSDT": 1798217999999
   }
 }
