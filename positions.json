@@ -1,24 +1,6 @@
 {
   "open": [
     {
-      "symbol": "SOXLBUSDT",
-      "entry": 39.44,
-      "sl": 37.6652,
-      "tp": 42.63464,
-      "size_usdt": 100.0,
-      "opened_ms": 1798078273272,
-      "score": 80
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "entry": 92.41,
-      "sl": 88.25155,
-      "tp": 99.89520999999999,
-      "size_usdt": 100.0,
-      "opened_ms": 1798078273272,
-      "score": 100
-    },
-    {
       "symbol": "ENAUSDT",
       "entry": 0.1315,
       "sl": 0.1255825,
@@ -26,6 +8,24 @@
       "size_usdt": 100.0,
       "opened_ms": 1798128235589,
       "score": 70
+    },
+    {
+      "symbol": "BTCUSDT",
+      "entry": 49836.98,
+      "sl": 47594.3159,
+      "tp": 53873.77538,
+      "size_usdt": 100.0,
+      "opened_ms": 1798186011821,
+      "score": 100
+    },
+    {
+      "symbol": "ETHUSDT",
+      "entry": 1577.61,
+      "sl": 1506.61755,
+      "tp": 1705.3964099999998,
+      "size_usdt": 100.0,
+      "opened_ms": 1798186011821,
+      "score": 100
     }
   ],
   "closed": [
@@ -183,6 +183,32 @@
       "opened_ms": 1797994607653,
       "closed_ms": 1798081199999,
       "score": 70
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 39.44,
+      "exit": 38.69,
+      "ret_pct": -2.4,
+      "pnl_usdt": -2.4,
+      "dur_jam": 24.81,
+      "size_usdt": 100.0,
+      "opened_ms": 1798078273272,
+      "closed_ms": 1798167599999,
+      "score": 80
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 92.41,
+      "exit": 93.86,
+      "ret_pct": 1.07,
+      "pnl_usdt": 1.07,
+      "dur_jam": 24.81,
+      "size_usdt": 100.0,
+      "opened_ms": 1798078273272,
+      "closed_ms": 1798167599999,
+      "score": 100
     }
   ],
   "last_signal": {
@@ -201,6 +227,8 @@
     "ZECUSDT": 1797868799999,
     "USD1USDT": 1798066799999,
     "SNDKBUSDT": 1798066799999,
-    "RWUSDUSDT": 1798081199999
+    "RWUSDUSDT": 1798081199999,
+    "SOXLBUSDT": 1798167599999,
+    "AAVEUSDT": 1798167599999
   }
 }
