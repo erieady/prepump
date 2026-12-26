@@ -1,24 +1,6 @@
 {
   "open": [
     {
-      "symbol": "BTCUSDT",
-      "entry": 49836.98,
-      "sl": 47594.3159,
-      "tp": 53873.77538,
-      "size_usdt": 100.0,
-      "opened_ms": 1798186011821,
-      "score": 100
-    },
-    {
-      "symbol": "ETHUSDT",
-      "entry": 1577.61,
-      "sl": 1506.61755,
-      "tp": 1705.3964099999998,
-      "size_usdt": 100.0,
-      "opened_ms": 1798186011821,
-      "score": 100
-    },
-    {
       "symbol": "RLUSDUSDT",
       "entry": 1.0006,
       "sl": 0.9555729999999999,
@@ -26,6 +8,15 @@
       "size_usdt": 100.0,
       "opened_ms": 1798246219507,
       "score": 100
+    },
+    {
+      "symbol": "TAOUSDT",
+      "entry": 176.6,
+      "sl": 168.653,
+      "tp": 190.9046,
+      "size_usdt": 100.0,
+      "opened_ms": 1798293457156,
+      "score": 80
     }
   ],
   "closed": [
@@ -222,6 +213,32 @@
       "opened_ms": 1798128235589,
       "closed_ms": 1798217999999,
       "score": 70
+    },
+    {
+      "symbol": "BTCUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 49836.98,
+      "exit": 49141.78,
+      "ret_pct": -1.89,
+      "pnl_usdt": -1.89,
+      "dur_jam": 24.89,
+      "size_usdt": 100.0,
+      "opened_ms": 1798186011821,
+      "closed_ms": 1798275599999,
+      "score": 100
+    },
+    {
+      "symbol": "ETHUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 1577.61,
+      "exit": 1568.24,
+      "ret_pct": -1.09,
+      "pnl_usdt": -1.09,
+      "dur_jam": 24.89,
+      "size_usdt": 100.0,
+      "opened_ms": 1798186011821,
+      "closed_ms": 1798275599999,
+      "score": 100
     }
   ],
   "last_signal": {
@@ -243,6 +260,8 @@
     "RWUSDUSDT": 1798081199999,
     "SOXLBUSDT": 1798167599999,
     "AAVEUSDT": 1798167599999,
-    "ENAUSDT": 1798217999999
+    "ENAUSDT": 1798217999999,
+    "BTCUSDT": 1798275599999,
+    "ETHUSDT": 1798275599999
   }
 }
