@@ -17,6 +17,15 @@
       "size_usdt": 100.0,
       "opened_ms": 1798186011821,
       "score": 100
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "entry": 1.0006,
+      "sl": 0.9555729999999999,
+      "tp": 1.0816485999999998,
+      "size_usdt": 100.0,
+      "opened_ms": 1798246219507,
+      "score": 100
     }
   ],
   "closed": [
