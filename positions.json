@@ -17,6 +17,15 @@
       "size_usdt": 100.0,
       "opened_ms": 1798293457156,
       "score": 80
+    },
+    {
+      "symbol": "TRXUSDT",
+      "entry": 0.2861,
+      "sl": 0.2732255,
+      "tp": 0.3092741,
+      "size_usdt": 100.0,
+      "opened_ms": 1798310347443,
+      "score": 70
     }
   ],
   "closed": [
