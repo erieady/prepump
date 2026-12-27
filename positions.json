@@ -1,15 +1,6 @@
 {
   "open": [
     {
-      "symbol": "TRXUSDT",
-      "entry": 0.2861,
-      "sl": 0.2732255,
-      "tp": 0.3092741,
-      "size_usdt": 100.0,
-      "opened_ms": 1798310347443,
-      "score": 70
-    },
-    {
       "symbol": "BTCUSDT",
       "entry": 49610.6,
       "sl": 47378.123,
@@ -25,6 +16,15 @@
       "tp": 65.33564,
       "size_usdt": 100.0,
       "opened_ms": 1798384729805,
+      "score": 80
+    },
+    {
+      "symbol": "ZECUSDT",
+      "entry": 827.2,
+      "sl": 789.976,
+      "tp": 894.2032,
+      "size_usdt": 100.0,
+      "opened_ms": 1798401335169,
       "score": 80
     }
   ],
@@ -274,6 +274,19 @@
       "opened_ms": 1798293457156,
       "closed_ms": 1798379999999,
       "score": 80
+    },
+    {
+      "symbol": "TRXUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 0.2861,
+      "exit": 0.2867,
+      "ret_pct": -0.29,
+      "pnl_usdt": -0.29,
+      "dur_jam": 24.35,
+      "size_usdt": 100.0,
+      "opened_ms": 1798310347443,
+      "closed_ms": 1798397999999,
+      "score": 70
     }
   ],
   "last_signal": {
@@ -298,6 +311,7 @@
     "ENAUSDT": 1798217999999,
     "BTCUSDT": 1798275599999,
     "ETHUSDT": 1798275599999,
-    "TAOUSDT": 1798379999999
+    "TAOUSDT": 1798379999999,
+    "TRXUSDT": 1798397999999
   }
 }
