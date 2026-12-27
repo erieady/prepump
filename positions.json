@@ -1,15 +1,6 @@
 {
   "open": [
     {
-      "symbol": "TAOUSDT",
-      "entry": 176.6,
-      "sl": 168.653,
-      "tp": 190.9046,
-      "size_usdt": 100.0,
-      "opened_ms": 1798293457156,
-      "score": 80
-    },
-    {
       "symbol": "TRXUSDT",
       "entry": 0.2861,
       "sl": 0.2732255,
@@ -26,6 +17,15 @@
       "size_usdt": 100.0,
       "opened_ms": 1798358702249,
       "score": 90
+    },
+    {
+      "symbol": "SOLUSDT",
+      "entry": 60.44,
+      "sl": 57.7202,
+      "tp": 65.33564,
+      "size_usdt": 100.0,
+      "opened_ms": 1798384729805,
+      "score": 80
     }
   ],
   "closed": [
@@ -261,6 +261,19 @@
       "opened_ms": 1798246219507,
       "closed_ms": 1798333199999,
       "score": 100
+    },
+    {
+      "symbol": "TAOUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 176.6,
+      "exit": 186.9,
+      "ret_pct": 5.33,
+      "pnl_usdt": 5.33,
+      "dur_jam": 24.04,
+      "size_usdt": 100.0,
+      "opened_ms": 1798293457156,
+      "closed_ms": 1798379999999,
+      "score": 80
     }
   ],
   "last_signal": {
@@ -284,6 +297,7 @@
     "AAVEUSDT": 1798167599999,
     "ENAUSDT": 1798217999999,
     "BTCUSDT": 1798275599999,
-    "ETHUSDT": 1798275599999
+    "ETHUSDT": 1798275599999,
+    "TAOUSDT": 1798379999999
   }
 }
