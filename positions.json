@@ -1,15 +1,6 @@
 {
   "open": [
     {
-      "symbol": "RLUSDUSDT",
-      "entry": 1.0006,
-      "sl": 0.9555729999999999,
-      "tp": 1.0816485999999998,
-      "size_usdt": 100.0,
-      "opened_ms": 1798246219507,
-      "score": 100
-    },
-    {
       "symbol": "TAOUSDT",
       "entry": 176.6,
       "sl": 168.653,
@@ -248,6 +239,19 @@
       "opened_ms": 1798186011821,
       "closed_ms": 1798275599999,
       "score": 100
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 1.0006,
+      "exit": 1.0006,
+      "ret_pct": -0.5,
+      "pnl_usdt": -0.5,
+      "dur_jam": 24.16,
+      "size_usdt": 100.0,
+      "opened_ms": 1798246219507,
+      "closed_ms": 1798333199999,
+      "score": 100
     }
   ],
   "last_signal": {
@@ -262,7 +266,7 @@
     "EIGENUSDT": 1797721199999,
     "SHELLUSDT": 1797778799999,
     "LTCUSDT": 1797800399999,
-    "RLUSDUSDT": 1797818399999,
+    "RLUSDUSDT": 1798333199999,
     "ZECUSDT": 1797868799999,
     "USD1USDT": 1798066799999,
     "SNDKBUSDT": 1798066799999,
