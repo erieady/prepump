@@ -17,6 +17,15 @@
       "size_usdt": 100.0,
       "opened_ms": 1798310347443,
       "score": 70
+    },
+    {
+      "symbol": "BTCUSDT",
+      "entry": 49610.6,
+      "sl": 47378.123,
+      "tp": 53629.0586,
+      "size_usdt": 100.0,
+      "opened_ms": 1798358702249,
+      "score": 90
     }
   ],
   "closed": [
