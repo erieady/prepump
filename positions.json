@@ -1,15 +1,6 @@
 {
   "open": [
     {
-      "symbol": "BTCUSDT",
-      "entry": 49610.6,
-      "sl": 47378.123,
-      "tp": 53629.0586,
-      "size_usdt": 100.0,
-      "opened_ms": 1798358702249,
-      "score": 90
-    },
-    {
       "symbol": "SOLUSDT",
       "entry": 60.44,
       "sl": 57.7202,
@@ -300,6 +291,19 @@
       "opened_ms": 1798401335169,
       "closed_ms": 1798415999999,
       "score": 80
+    },
+    {
+      "symbol": "BTCUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 49610.6,
+      "exit": 48222.83,
+      "ret_pct": -3.3,
+      "pnl_usdt": -3.3,
+      "dur_jam": 24.92,
+      "size_usdt": 100.0,
+      "opened_ms": 1798358702249,
+      "closed_ms": 1798448399999,
+      "score": 90
     }
   ],
   "last_signal": {
@@ -322,7 +326,7 @@
     "SOXLBUSDT": 1798167599999,
     "AAVEUSDT": 1798167599999,
     "ENAUSDT": 1798217999999,
-    "BTCUSDT": 1798275599999,
+    "BTCUSDT": 1798448399999,
     "ETHUSDT": 1798275599999,
     "TAOUSDT": 1798379999999,
     "TRXUSDT": 1798397999999
