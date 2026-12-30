@@ -1,13 +1,22 @@
 {
   "open": [
     {
-      "symbol": "ADAUSDT",
-      "entry": 0.1253,
-      "sl": 0.11966149999999999,
-      "tp": 0.1354493,
+      "symbol": "BNBUSDT",
+      "entry": 459.6,
+      "sl": 438.918,
+      "tp": 496.8276,
       "size_usdt": 100.0,
-      "opened_ms": 1798516829224,
-      "score": 80
+      "opened_ms": 1798618733321,
+      "score": 90
+    },
+    {
+      "symbol": "ENAUSDT",
+      "entry": 0.1217,
+      "sl": 0.1162235,
+      "tp": 0.1315577,
+      "size_usdt": 100.0,
+      "opened_ms": 1798618733321,
+      "score": 70
     }
   ],
   "closed": [
@@ -334,6 +343,19 @@
       "opened_ms": 1798516829224,
       "closed_ms": 1798567199999,
       "score": 100
+    },
+    {
+      "symbol": "ADAUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 0.1253,
+      "exit": 0.1224,
+      "ret_pct": -2.81,
+      "pnl_usdt": -2.81,
+      "dur_jam": 24.99,
+      "size_usdt": 100.0,
+      "opened_ms": 1798516829224,
+      "closed_ms": 1798606799999,
+      "score": 80
     }
   ],
   "last_signal": {
@@ -361,6 +383,7 @@
     "TAOUSDT": 1798379999999,
     "TRXUSDT": 1798397999999,
     "SOLUSDT": 1798473599999,
-    "HYPEUSDT": 1798567199999
+    "HYPEUSDT": 1798567199999,
+    "ADAUSDT": 1798606799999
   }
 }
