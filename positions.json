@@ -17,6 +17,15 @@
       "size_usdt": 100.0,
       "opened_ms": 1798618733321,
       "score": 70
+    },
+    {
+      "symbol": "XRPUSDT",
+      "entry": 0.7496,
+      "sl": 0.7158680000000001,
+      "tp": 0.8103176,
+      "size_usdt": 100.0,
+      "opened_ms": 1798647758929,
+      "score": 80
     }
   ],
   "closed": [
