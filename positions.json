@@ -1,15 +1,6 @@
 {
   "open": [
     {
-      "symbol": "DOGEUSDT",
-      "entry": 0.04771,
-      "sl": 0.04556305,
-      "tp": 0.051574510000000004,
-      "size_usdt": 100.0,
-      "opened_ms": 1798685620996,
-      "score": 90
-    },
-    {
       "symbol": "SNDKBUSDT",
       "entry": 85.57,
       "sl": 81.71934999999999,
@@ -395,6 +386,19 @@
       "opened_ms": 1798647758929,
       "closed_ms": 1798736399999,
       "score": 80
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "outcome": "TIMEOUT",
+      "entry": 0.04771,
+      "exit": 0.04625,
+      "ret_pct": -3.56,
+      "pnl_usdt": -3.56,
+      "dur_jam": 24.11,
+      "size_usdt": 100.0,
+      "opened_ms": 1798685620996,
+      "closed_ms": 1798772399999,
+      "score": 90
     }
   ],
   "last_signal": {
@@ -425,6 +429,7 @@
     "HYPEUSDT": 1798567199999,
     "ADAUSDT": 1798606799999,
     "BNBUSDT": 1798707599999,
-    "XRPUSDT": 1798736399999
+    "XRPUSDT": 1798736399999,
+    "DOGEUSDT": 1798772399999
   }
 }
